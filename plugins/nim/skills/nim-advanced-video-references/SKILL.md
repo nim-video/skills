@@ -63,9 +63,13 @@ or substitute generated sound.
 
 ## Generate
 
-Use `media_upload` for each reference that needs a Nim URL. If any upload
-fails, stop. Follow `nim-defaults` to show settings and any credit estimate
-and get confirmation before spending credits.
+Use `media_upload` for each reference that needs a Nim URL. For WAV files,
+set the multipart file type explicitly in the returned curl command, e.g.
+`-F 'file=@beat.wav;type=audio/wav'`. Some curl versions infer a MIME type
+that Nim rejects. If any upload fails, stop before generation.
+
+Follow `nim-defaults` to show settings and any credit estimate and get
+confirmation before spending credits.
 
 Call `generate_video` with the selected `model_id`, all required fields and
 only contract-supported options. Include the catalog name as `model_name`
