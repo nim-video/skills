@@ -13,7 +13,7 @@ description: >-
 
 # Nim plugin update
 
-Installed plugin version: `0.8.1`
+Installed plugin version: `0.9.0`
 
 ## Connect Nim first
 
